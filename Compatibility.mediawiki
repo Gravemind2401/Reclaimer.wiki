@@ -235,10 +235,10 @@ Below is a table of what features are supported in which games. If a build is no
 21401.13.04.23.1849.main<br>
 21501.13.08.06.2311.main<br>
 21522.13.10.17.1936.main
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x360/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x360/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x360/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x360/32CD32/32CD32.png]]
 |
 |}
 </small>
@@ -319,10 +319,10 @@ Feb 19 2021 11:19:43<br>
 Mar  5 2021 08:45:13<br>
 Mar 14 2021 03:19:55<br>
 May 19 2021 16:19:54
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x270/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x270/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x270/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x270/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo 3 ODST
@@ -333,10 +333,10 @@ Aug 24 2020 08:37:26<br>
 Aug 28 2020 08:43:36<br>
 Sep 29 2020 10:59:04<br>
 Dec  4 2020 18:24:06
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x126/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x126/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x126/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x126/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo Reach
@@ -350,28 +350,28 @@ Jun  5 2020 10:40:14<br>
 Oct 15 2020 18:23:50<br>
 Nov 24 2020 18:32:37<br>
 Mar  4 2021 13:14:28
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x198/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x198/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x198/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x198/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo 4
 |-
 !Oct 12 2020 08:13:40<br>
 Oct 26 2020 11:43:08
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/125x18/FFD700/FFD700.png]]<sup>2</sup>
+|style="background:#32CD32"|[[https://via.placeholder.com/125x36/32CD32/32CD32.png]]
+|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/125x36/FFD700/FFD700.png]]<sup>2</sup>
 |
 |
 |
 |-
 !Mar 20 2021 04:23:02<br>
 May 16 2021 10:41:44
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x36/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x36/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x36/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/125x36/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo 2 Anniversary Multiplayer
@@ -382,8 +382,8 @@ May 10 2020 21:14:00<br>
 May 12 2020 12:18:21<br>
 Jul 25 2020 22:24:58<br>
 Sep 30 2020 20:30:41
-|style="background:#32CD32"|[[https://via.placeholder.com/125x18/32CD32/32CD32.png]]
-|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/125x18/FFD700/FFD700.png]]<sup>2</sup>
+|style="background:#32CD32"|[[https://via.placeholder.com/125x144/32CD32/32CD32.png]]
+|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/125x144/FFD700/FFD700.png]]<sup>2</sup>
 |
 |
 |
