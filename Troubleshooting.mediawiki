@@ -1,0 +1,25 @@
+= Opening Bitmaps/Models etc =
+When you first open a .map file you will see a list of folders which represent the categories for different kinds of tags. Double-click on a tag to open it with the default action, or right-click and select <code>Open With...</code> to choose how to open it if there are multiple actions.
+* Bitmaps are under <code>bitmap</code> folder
+* Models are under <code>render_model</code> (Excluding Halo 1)
+** Halo 1 Xbox uses the <code>model</code> folder
+** Halo 1 PC uses the <code>gbxmodel</code> folder
+* BSP models are under <code>scenario_structure_bsp</code>
+* Sounds are under <code>sound</code>
+* The above tags and all others can also be opened in the meta viewer
+'''Note''': tags in the <code>model</code> folder (Halo 2+) do not contain model meshes - you need the <code>render_model</code> tags.
+
+For .s3dpak files you can find bitmaps under the <code>Textures</code> folder.
+
+= Nothing Happens When I Open A Tag =
+If nothing happens when double-clicking a tag it means there was an error opening the tag or there is no action available for that kind of tag. You can check for errors by selecting <code>View > Output</code> from the main menu.
+
+If you are trying to open the meta viewer but nothing is happening and it does not appear in the <code>Open With...</code> menu, this typically means the meta viewer has not been configured correctly or there was no xml file found for this kind of tag. Check that you have configured your [[Settings#Meta_Viewer|Meta Viewer Settings]] and that there is an xml corresponding to the type of tag you are trying to open.
+
+If you are using the <code>Open With...</code> menu and do not see a plugin action available you may be looking at the wrong kind of tag or the plugin may not have been able to load. If the plugin was not loaded there will be a message in the output panel when the app starts. If this happens you may just need to update Reclaimer and/or the plugin.
+
+= Error: The file cannot be opened =
+For Halo CE: Anniversary you will need to decompress the map files before they can be used in Reclaimer. For any other map files this error means that this version of the game is not supported, or you may need to update Reclaimer. Maps from new flights and title updates are not automatically supported - you will need to wait until an update is available. You can also check the [[Compatibility]] page to see what files are supported.
+
+= "Data not found" Errors During Tag Extraction =
+This error means the tag details exist in the map but there is no actual resource data for it. You will be able to view it in the meta viewer, but it does not have any associated bitmap data/mesh data etc. In cases where a tag is not actually used anywhere in a level, the resources for that tag may be left out of the map file to save space. When this happens it is not possible to extract the tag, however it may exist in another map instead.
