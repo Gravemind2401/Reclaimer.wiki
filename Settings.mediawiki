@@ -43,7 +43,7 @@ The settings panel can be opened using the menu under <code>Tools > Settings</co
 |-
 | Bitmap Mode
 | Default
-| [[#bitmap-mode|See below]]
+| [[Settings#bitmap-mode|See below]]
 |-
 | Data Folder
 | <code>.\Plugins\Batch Extractor\</code>
@@ -55,7 +55,7 @@ The settings panel can be opened using the menu under <code>Tools > Settings</co
 |-
 | Folder Mode
 | Hierarchy
-| [[#folder-mode|See below]]
+| [[Settings#folder-mode|See below]]
 |-
 | Model Format
 | AMF
@@ -116,7 +116,7 @@ Controls the subdirectory structure of extracted files.
 |-
 | Plugin Profiles
 | ''(based on Assembly folder structure)''
-| [[#plugin-profiles|See below]]
+| [[Settings#plugin-profiles|See below]]
 |-
 | Plugins Folder
 |
@@ -139,7 +139,7 @@ Plugin profiles are used to determine which xml plugins should be loaded for any
 | The folder path, relative to the <code>Plugins Folder</code>, that the plugins for this profile are stored
 |-
 | Filename Format
-| [[#filename-format|See below]]
+| [[Settings#filename-format|See below]]
 |-
 | Map Types
 | A list of different types of map files this profile can be used for
@@ -204,7 +204,7 @@ This is the format of the plugin filenames. The filename format uses tokens that
 |-
 | Output Filename Format
 | {0}[{1}]
-| [[#output-filename-format|See below]]
+| [[Settings#output-filename-format|See below]]
 |}
 
 == Output Filename Format ==
