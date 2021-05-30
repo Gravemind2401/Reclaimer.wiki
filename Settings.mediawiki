@@ -1,0 +1,216 @@
+The settings panel can be opened using the menu under <code>Tools > Settings</code>. The settings are grouped into sections that can be selected from using the drop-down at the top of the settings panel. The settings from each section are outlined below.
+
+= Reclaimer =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| Auto Updates Check<sup>1</sup>
+| No
+| Check for updates when Reclaimer starts
+|-
+| Max Recent Files Count
+| 10
+| The maximum number of files to keep in the <code>Recent Files</code> menu
+|-
+| Restore Window State
+| No
+| If the Reclaimer window is maximized when you close it then it will start maximized next time you open it
+|}
+
+<sup>1</sup> Automatic update checks will happen a maximum of once per 12 hours. Update checks can be run manually using the <code>Check for updates</code> menu.
+
+= Batch Extractor =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| Auto Update Data Folder
+| No
+| When a folder is selected from the <code>Data Folder Prompt</code> it will be saved as the new <code>Data Folder</code>
+|-
+| Batch Worker Count
+| 1
+| The number of files that can be extracted concurrently. Higher numbers will use more CPU.
+|-
+| Bitmap Format
+| TIF
+| The bitmap format to use for batch extractions
+|-
+| Bitmap Mode
+| Default
+| [[#bitmap-mode|See below]]
+|-
+| Data Folder
+| <code>.\Plugins\Batch Extractor\</code>
+| The folder that extracted files will be saved to
+|-
+| Data Folder Prompt
+| Yes
+| Show a confirmation popup to select the output folder each time a batch extraction is started
+|-
+| Folder Mode
+| Hierarchy
+| [[#folder-mode|See below]]
+|-
+| Model Format
+| AMF
+| The model format to use for batch extractions
+|-
+| Overwrite Existing
+| Yes
+| When disabled, items will not be extracted if a file with the same name already exists
+|}
+
+== Bitmap Mode ==
+
+This controls the way in which bitmaps are extracted.
+
+* '''Default''': Each bitmap will be saved to a single 32-bit RGBA image.
+* '''Bgr24''': Each bitmap will be saved to a single 24-bit RGB image.
+* '''IsolateAlpha''': Each bitmap will be saved to two separate image files - one for RGB channels and one for the alpha channel. The files will be named <code>{tag_name}_hue</code> and <code>{tag_name}_alpha</code> respectively.
+* '''IsolateAll''': Each bitmap will be saved to four separate image files - one for each channel. The files will be named as <code>{tag_name}_{channel}</code>.
+* '''MixedIsolate''': If a bitmap name ends with <code>_multi</code>, <code>_multipurpose</code> or <code>_cc</code> (the underscore may also be a space) then <code>IsolateAll</code> is used. Otherwise, <code>IsolateAlpha</code> is used.
+
+== Folder Mode ==
+
+Controls the subdirectory structure of extracted files.
+
+* '''Hierarchy''': Tags will be extracted to a folder path the same as the tag name.
+** For example, a tag named <code>objects\scenery\foliage\tree.bitmap</code> would be saved to <code>{data_folder}\objects\scenery\foliage\tree.tif</code>.
+* '''TagClass''': Tags will be extracted to a folder with the same name as their tag group.
+** For example, a tag named <code>objects\scenery\foliage\tree.bitmap</code> would be saved to <code>{data_folder}\bitmap\tree.tif</code>.
+* '''Hybrid''': Tags will be extracted to a folder path which is their tag group name followed by the tag name.
+** For example, a tag named <code>objects\scenery\foliage\tree.bitmap</code> would be saved to <code>{data_folder}\bitmap\objects\scenery\foliage\tree.tif</code>.
+
+= Map Viewer =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| Auto Update Maps Folder
+| No
+| Each time a map file is opened it’s parent folder will be saved as the new <code>Maps Folder</code>
+|-
+| Hierarchy View
+| No
+| Disable to group tags by type, enable to group tags by folder structure
+|-
+| Maps Folder
+|
+| The initial folder selected when browsing for a map file
+|}
+
+= Meta Viewer =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| Plugin Profiles
+| ''(based on Assembly folder structure)''
+| [[#plugin-profiles|See below]]
+|-
+| Plugins Folder
+|
+| The parent folder containing all per-game plugin folders
+|-
+| Show Invisibles
+| No
+| Show fields in the meta viewer even if they are marked as not visible
+|}
+
+== Plugin Profiles ==
+
+Plugin profiles are used to determine which xml plugins should be loaded for any given map file. A map type can be included in multiple profiles to specify fallback profiles. This will cause the meta viewer to search the profiles list from top to bottom and use the first one with a matching xml file, allowing map types to have separate plugin folders but still have some plugins in common if nothing changed between builds.
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Property
+!style="width:75%;"| Description
+|-
+| Subfolder
+| The folder path, relative to the <code>Plugins Folder</code>, that the plugins for this profile are stored
+|-
+| Filename Format
+| [[#filename-format|See below]]
+|-
+| Map Types
+| A list of different types of map files this profile can be used for
+|-
+| Module Types
+| A list of different types of Halo 5 module files this profile can be used for
+|}
+
+==== Filename Format ====
+
+This is the format of the plugin filenames. The filename format uses tokens that represent details of the tag that is being loaded.
+* <code>{0}</code> represents the tag group code, such as <code>bitm</code>
+* <code>{1}</code> represents the tag group name, such as <code>bitmap</code>
+* <code>{0,-4}</code> in the default setting represents the tag group code, but right-padded with spaces if it is shorter than 4 characters If a tag group code contains characters that are not valid Windows filename characters, they will be substitued with <code>_</code>.
+
+= Module Viewer =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| Hierarchy View
+| No
+| Disable to group tags by type, enable to group tags by folder structure
+|-
+| Modules Folder
+|
+| The initial folder selected when browsing for a module file
+|}
+
+= Pak Viewer =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| s3dpak Folder
+|
+| The initial folder selected when browsing for s3dpak files
+|}
+
+= Sound Extractor =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| FFmpeg Path
+| <code>.\Plugins\ffmpeg\ffmpeg.exe</code>
+| The path to <code>ffmpeg.exe</code>
+|-
+| Log FFmpeg Output
+| No
+| Enable to show ffmpeg console output in Reclaimer’s output panel
+|-
+| Output File Extension
+| wav
+| The file extension to use when creating sound files. FFmpeg will use this to determine any conversion that should be done.
+|-
+| Output Filename Format
+| {0}[{1}]
+| [[#output-filename-format|See below]]
+|}
+
+== Output Filename Format ==
+
+This controls format of the filenames of extracted sound files. A single sound tag can have multiple sound permutations in it. Each permutation is extracted into a separate file. The filename format uses tokens that represent details of each tag that is being extracted.
+* <code>{0}</code> will be replaced with tag name
+* <code>{1}</code> will be replaced with the permutation name
+* <code>{2}</code> will be replaced with the permutation index
+* The rest of the name will remain how it is in the setting. For example, using the default setting a sound file name could be <code>tag_name[permutation_name].wav</code> because the [] characters will not be replaced.
