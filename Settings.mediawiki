@@ -153,7 +153,8 @@ Plugin profiles are used to determine which xml plugins should be loaded for any
 This is the format of the plugin filenames. The filename format uses tokens that represent details of the tag that is being loaded.
 * <code>{0}</code> represents the tag group code, such as <code>bitm</code>
 * <code>{1}</code> represents the tag group name, such as <code>bitmap</code>
-* <code>{0,-4}</code> in the default setting represents the tag group code, but right-padded with spaces if it is shorter than 4 characters If a tag group code contains characters that are not valid Windows filename characters, they will be substitued with <code>_</code>.
+* <code>{0,-4}</code> in the default setting represents the tag group code, but right-padded with spaces if it is shorter than 4 characters
+* If a tag group code contains characters that are not valid Windows filename characters, they will be substitued with <code>_</code>.
 
 = Module Viewer =
 
