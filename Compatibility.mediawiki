@@ -10,13 +10,13 @@ Below is a table of what features are supported in which games. If a build is no
 !style="width: 14%;"| BSPs
 !style="width: 14%;"| Sounds
 |-
-!colspan="6"|Halo: Combat Evolved
+!colspan="6"|Halo: Combat Evolved<sup>1</sup>
 |-
 !01.01.14.2342
 |style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
 |style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/100x18/FFD700/FFD700.png]]<sup>2</sup>
+|
 |
 |-
 !colspan="6"|Halo 2 Beta
@@ -38,6 +38,9 @@ Below is a table of what features are supported in which games. If a build is no
 |style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
 |}
 </small>
+
+<sup>1</sup> Files must be decompressed before use.<br>
+<sup>2</sup> Model support is partial. Many models will not work.
 
 = Original PC Releases =
 <small>
@@ -245,7 +248,7 @@ Below is a table of what features are supported in which games. If a build is no
 
 <sup>1</sup> Files must be decompressed before use.<br>
 <sup>2</sup> While these files have bitmap tags they do not contain actual bitmap data. Models and BSPs will be textureless.<br>
-<sup>3</sup> Compatability not confirmed, but assumed to be no different than the main release.
+<sup>3</sup> Compatibility not confirmed, but assumed to be no different than the main release.
 
 = Halo 5 (PC) =
 <small>
