@@ -101,7 +101,7 @@ Below is a table of what features are supported in which games. If a build is no
 |style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
 |style="background:#A9A9A9"|[[https://via.placeholder.com/100x18/A9A9A9/A9A9A9.png]]
 |style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|
 |
 |-
 !colspan="6"|Halo CE: Anniversary (.s3dpak files)<sup>1</sup>
@@ -247,7 +247,7 @@ Below is a table of what features are supported in which games. If a build is no
 </small>
 
 <sup>1</sup> Files must be decompressed before use.<br>
-<sup>2</sup> While these files have bitmap tags they do not contain actual bitmap data. Models and BSPs will be textureless.<br>
+<sup>2</sup> While these files have bitmap tags they do not contain actual bitmap data. Models will be textureless.<br>
 <sup>3</sup> Compatibility not confirmed, but assumed to be no different than the main release.
 
 = Halo 5 (PC) =
@@ -295,14 +295,9 @@ Below is a table of what features are supported in which games. If a build is no
 |-
 !colspan="6"|Not Supported
 |-
-!colspan="6"|Halo CE: Anniversary (.s3dpak files)<sup>1</sup>
+!colspan="6"|Halo CE: Anniversary (.s3dpak files)
 |-
-!01.00.01.0563
-|
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
-|
-|
-|
+!colspan="6"|Unknown Compatibility
 |-
 !colspan="6"|Halo 2
 |-
@@ -366,7 +361,7 @@ May 26 2021 10:02:45
 !Oct 12 2020 08:13:40<br>
 Oct 26 2020 11:43:08
 |style="background:#32CD32"|[[https://via.placeholder.com/100x36/32CD32/32CD32.png]]
-|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/100x36/FFD700/FFD700.png]]<sup>2</sup>
+|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/100x36/FFD700/FFD700.png]]<sup>1</sup>
 |
 |
 |
@@ -389,7 +384,7 @@ May 12 2020 12:18:21<br>
 Jul 25 2020 22:24:58<br>
 Sep 30 2020 20:30:41
 |style="background:#32CD32"|[[https://via.placeholder.com/100x144/32CD32/32CD32.png]]
-|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/100x144/FFD700/FFD700.png]]<sup>2</sup>
+|style="background:#FFD700;text-align:center"|[[https://via.placeholder.com/100x144/FFD700/FFD700.png]]<sup>1</sup>
 |
 |
 |
@@ -403,5 +398,4 @@ Sep 30 2020 20:30:41
 |}
 </small>
 
-<sup>1</sup> Files must be decompressed before use.<br>
-<sup>2</sup> Bitmap support is partial. Many bitmaps will not work.
+<sup>1</sup> Bitmap support is partial. Many bitmaps will not work.
