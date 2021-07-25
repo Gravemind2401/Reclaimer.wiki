@@ -56,6 +56,15 @@ Below is a table of what features are supported in which games. If a build is no
 |-
 !colspan="6"|Not Supported
 |-
+!colspan="6"|Halo: Combat Evolved (Beta)
+|-
+!01.07.30.0452
+|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|
+|-
 !colspan="6"|Halo: Combat Evolved
 |-
 !01.00.00.0564
@@ -293,7 +302,12 @@ Below is a table of what features are supported in which games. If a build is no
 |-
 !colspan="6"|Halo CE: Anniversary (.map files)
 |-
-!colspan="6"|Not Supported
+!01.03.43.0000
+|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+|
+|
 |-
 !colspan="6"|Halo CE: Anniversary (.s3dpak files)
 |-
