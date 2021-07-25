@@ -10,7 +10,7 @@ In general, Reclaimer works with these kinds of files:
 * <code>.map</code> files from Halo 1 to Halo 4 (Xbox)
 * <code>.yelo</code>  files from Halo Custom Edition (Open Sauce enhanced)
 * <code>.s3dpak</code> files (decompressed) from Halo CE Anniversary
-* <code>.map</code> files from Halo 3 to Halo 4 (MCC PC)
+* <code>.map</code> files from Halo 1, 3 ODST, Reach and 4 (MCC PC)
 * <code>.module</code> files from Halo 5
 See the [[Compatibility]] page for more details.
 
