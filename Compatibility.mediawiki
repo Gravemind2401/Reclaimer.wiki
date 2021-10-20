@@ -331,11 +331,14 @@ Feb 19 2021 11:19:43<br>
 Mar  5 2021 08:45:13<br>
 Mar 14 2021 03:19:55<br>
 May 19 2021 16:19:54<br>
-Jun  9 2021 09:25:41
-|style="background:#32CD32"|[[https://via.placeholder.com/100x298/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x298/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x298/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x298/32CD32/32CD32.png]]
+Jun  9 2021 09:25:41<br>
+Aug 25 2021 03:43:53<br>
+Sep 29 2021 09:17:56<br>
+Oct 11 2021 04:58:42
+|style="background:#32CD32"|[[https://via.placeholder.com/100x370/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x370/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x370/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x370/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo 3 ODST
@@ -345,11 +348,13 @@ Aug 17 2020 01:12:27<br>
 Aug 24 2020 08:37:26<br>
 Aug 28 2020 08:43:36<br>
 Sep 29 2020 10:59:04<br>
-Dec  4 2020 18:24:06
-|style="background:#32CD32"|[[https://via.placeholder.com/100x126/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x126/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x126/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x126/32CD32/32CD32.png]]
+Dec  4 2020 18:24:06<br>
+Aug 25 2021 03:35:05<br>
+Sep 18 2021 21:15:55
+|style="background:#32CD32"|[[https://via.placeholder.com/100x180/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x180/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x180/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x180/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo Reach
@@ -363,11 +368,13 @@ Jun  5 2020 10:40:14<br>
 Oct 15 2020 18:23:50<br>
 Nov 24 2020 18:32:37<br>
 Mar  4 2021 13:14:28<br>
-May 26 2021 10:02:45
-|style="background:#32CD32"|[[https://via.placeholder.com/100x206/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x206/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x206/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x206/32CD32/32CD32.png]]
+May 26 2021 10:02:45<br>
+Aug 11 2021 15:50:30<br>
+Sep 13 2021 09:49:52
+|style="background:#32CD32"|[[https://via.placeholder.com/100x260/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x260/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x260/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x260/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo 4
@@ -382,11 +389,12 @@ Oct 26 2020 11:43:08
 |-
 !Mar 20 2021 04:23:02<br>
 May 16 2021 10:41:44<br>
-May 27 2021 15:23:34
-|style="background:#32CD32"|[[https://via.placeholder.com/100x54/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x54/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x54/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x54/32CD32/32CD32.png]]
+May 27 2021 15:23:34<br>
+Sep 10 2021 06:54:23
+|style="background:#32CD32"|[[https://via.placeholder.com/100x72/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x72/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x72/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x72/32CD32/32CD32.png]]
 |
 |-
 !colspan="6"|Halo 2 Anniversary Multiplayer
@@ -403,11 +411,12 @@ Sep 30 2020 20:30:41
 |
 |
 |-
-!Dec 25 2020 16:05:40
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
-|style="background:#32CD32"|[[https://via.placeholder.com/100x18/32CD32/32CD32.png]]
+!Dec 25 2020 16:05:40<br>
+Sep 23 2021 02:46:19
+|style="background:#32CD32"|[[https://via.placeholder.com/100x36/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x36/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x36/32CD32/32CD32.png]]
+|style="background:#32CD32"|[[https://via.placeholder.com/100x36/32CD32/32CD32.png]]
 |
 |}
 </small>
