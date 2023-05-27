@@ -3,8 +3,6 @@ Reclaimer is a tool for viewing and exporting data in game files. While it's des
 
 Reclaimer is intended for modding purposes, such as porting Halo content between different Halo games (such as Custom Edition, back in the day) as well as for content creators to use as reference and/or make cool renders/animations with, like Machinima and SFM for example.
 
-Be sure to check out the [https://github.com/Gravemind2401/Reclaimer.Architect Reclaimer Architect] plugin (Halo3+) for scenario editing capabilities akin to Sapien from Halo Custom Edition.
-
 == Supported Files ==
 In general, Reclaimer works with these kinds of files:
 * <code>.map</code> files from Halo 1 to Halo 4 (Xbox)
