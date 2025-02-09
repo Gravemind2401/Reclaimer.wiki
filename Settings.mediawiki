@@ -87,6 +87,32 @@ Controls the subdirectory structure of extracted files.
 * '''Hybrid''': Tags will be extracted to a folder path which is their tag group name followed by the tag name.
 ** For example, a tag named <code>objects\scenery\foliage\tree.bitmap</code> would be saved to <code>{data_folder}\bitmap\objects\scenery\foliage\tree.tif</code>.
 
+= Map Browser =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| Additional Map Folders
+| 
+| Additional folders where the map browser will search for map files (other than Steam). The map browser will search each of these folders for any <code>.map</code> files, including subfolders, up to 3 levels deep.
+|-
+| Close After Selecting Map
+| No
+| Close the map browser after picking a map from the list
+|-
+| Show On Startup
+| No
+| Open the map browser as soon as Reclaimer starts
+|-
+| Steam Library Folder
+| 
+| The "Steam Library" folder for the Steam Library that has MCC installed (<b>not the MCC install folder itself</b>). This will be the folder that has a <code>steamapps</code> subfolder. If this folder is not set correctly then no MCC maps will appear in the map browser.
+|}
+
+Note that the map browser will not automatically search again if you change the folder settings. After changing folder settings, you will need to click the "Reload Map List" button in the bottom left of the map browser.
+
 = Map Viewer =
 
 {| class="wikitable" style="width:90%;"
@@ -156,6 +182,26 @@ This is the format of the plugin filenames. The filename format uses tokens that
 * <code>{0,-4}</code> in the default setting represents the tag group code, but right-padded with spaces if it is shorter than 4 characters
 * If a tag group code contains characters that are not valid Windows filename characters, they will be substitued with <code>_</code>.
 
+= Model Viewer =
+
+{| class="wikitable" style="width:90%;"
+!style="width:25%;"| Setting
+!style="width:25%;"| Default
+!style="width:50%;"| Description
+|-
+| Assimp Scale
+| 0.03048
+| The scale to use when exporting models via Assimp (used for obj and collada exports)
+|-
+| Default Save Format
+| RMF
+| The initial 'Save as type' option when saving models from the Model Viewer
+|-
+| Embedded Material Extension
+| tif
+| The file extension used for texture file references saved as part of Assimp exports (obj and collada)
+|}
+
 = Module Viewer =
 
 {| class="wikitable" style="width:90%;"
@@ -170,7 +216,21 @@ This is the format of the plugin filenames. The filename format uses tokens that
 | Modules Folder
 |
 | The initial folder selected when browsing for a module file
+|-
+| Show Tag Resources
+|
+| This option enables tag resources to appear in the tag list for module files. Tag resources will be nested under the tag they belong to. This is useful for dumping resource data.
+|-
+| String IDs File
+|
+| The path to the "string IDs file"
 |}
+
+== String IDs File ==
+
+In Halo Infinite module files, there are no tag names. Instead, each tag "name" will just be the ID of the tag. The string IDs file is used to look up tag names by ID. You can find a starting file to use here: [https://github.com/Surasia/ReclaimerFiles]
+
+The string IDs file must be one string per line, in the format of <code>stringIdNumber:path\to\tag\tag_name</code>. Even if you don't know the actual tag names, you can use this file to provide your own tag names to help identify certain tags.
 
 = Pak Viewer =
 
