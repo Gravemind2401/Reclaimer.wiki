@@ -1,3 +1,5 @@
+= General =
+
 In general, Reclaimer has full support for the latest builds of MCC map files and the retail builds of Xbox map files.
 
 Note that sound extraction is only supported for the Xbox 360 map files from Halo 3, ODST and Halo Reach.
