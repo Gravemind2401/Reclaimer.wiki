@@ -7,9 +7,10 @@ When you first open a .map file you will see a list of folders which represent t
 * BSP models are under <code>scenario_structure_bsp</code>
 * Sounds are under <code>sound</code>
 * The above tags and all others can also be opened in the meta viewer
+
 '''Note''': tags in the <code>model</code> folder (Halo 2+) do not contain model meshes - you need the <code>render_model</code> tags.
 
-For .s3dpak files you can find bitmaps under the <code>Textures</code>, models under the <code>Templates</code> folder and BSPs under the <code>Scene</code> folder.
+For '''.s3dpak''' files you can find bitmaps under the <code>Textures</code>, models under the <code>Templates</code> folder and BSPs under the <code>Scene</code> folder.
 
 = Nothing Happens When I Open A Tag =
 If nothing happens when double-clicking a tag it means there was an error opening the tag or there is no action available for that kind of tag. You can check for errors by selecting <code>View > Output</code> from the main menu.
