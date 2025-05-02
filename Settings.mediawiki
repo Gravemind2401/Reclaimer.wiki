@@ -261,7 +261,7 @@ The string IDs file must be one string per line, in the format of <code>stringId
 |-
 | Output File Extension
 | wav
-| The file extension to use when creating sound files. FFmpeg will use this to determine any conversion that should be done.
+| The file extension to use when creating sound files. FFmpeg will use this to determine any conversion that should be done. If left blank then no conversion will be done.
 |-
 | Output Filename Format
 | {0}[{1}]
